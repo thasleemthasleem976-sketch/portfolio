@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-labelledby="t d">
+  <title id="t">Code editor illustration</title>
+  <desc id="d">A code editor window showing a developer profile object for Thasleem S., with skill tags below.</desc>
+  <rect width="640" height="460" rx="16" fill="#e3f3f1"/>
+  <circle cx="560" cy="70" r="90" fill="#0b6e66" opacity="0.10"/>
+  <circle cx="90" cy="400" r="70" fill="#0b6e66" opacity="0.10"/>
+
+  <rect x="50" y="50" width="540" height="300" rx="12" fill="#0f1c2e"/>
+  <path d="M50 62a12 12 0 0 1 12-12h516a12 12 0 0 1 12 12v22H50z" fill="#16293f"/>
+  <circle cx="76" cy="67" r="6" fill="#ff6b6b"/>
+  <circle cx="98" cy="67" r="6" fill="#ffc857"/>
+  <circle cx="120" cy="67" r="6" fill="#4cd4a0"/>
+  <text x="320" y="72" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8fa3b8">portfolio.js</text>
+
+  <g font-family="Consolas, Menlo, 'Courier New', monospace" font-size="17">
+    <text x="78" y="125"><tspan fill="#c792ea">const</tspan><tspan fill="#e6edf5"> developer </tspan><tspan fill="#89ddff">=</tspan><tspan fill="#e6edf5"> {</tspan></text>
+    <text x="102" y="157"><tspan fill="#7fe0d6">name</tspan><tspan fill="#e6edf5">: </tspan><tspan fill="#ffd479">"Thasleem S."</tspan><tspan fill="#e6edf5">,</tspan></text>
+    <text x="102" y="189"><tspan fill="#7fe0d6">role</tspan><tspan fill="#e6edf5">: </tspan><tspan fill="#ffd479">"CSE Student"</tspan><tspan fill="#e6edf5">,</tspan></text>
+    <text x="102" y="221"><tspan fill="#7fe0d6">focus</tspan><tspan fill="#e6edf5">: [</tspan><tspan fill="#ffd479">"Web"</tspan><tspan fill="#e6edf5">, </tspan><tspan fill="#ffd479">"AI"</tspan><tspan fill="#e6edf5">],</tspan></text>
+    <text x="102" y="253"><tspan fill="#7fe0d6">learning</tspan><tspan fill="#e6edf5">: </tspan><tspan fill="#f78c6c">true</tspan><tspan fill="#e6edf5">,</tspan></text>
+    <text x="78" y="285" fill="#e6edf5">};</text>
+  </g>
+  <rect x="78" y="305" width="10" height="20" fill="#7fe0d6"/>
+
+  <g font-family="system-ui, 'Segoe UI', sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="50" y="385" width="76" height="32" rx="16" fill="#0b6e66"/>
+    <text x="88" y="406" fill="#fff">HTML</text>
+    <rect x="136" y="385" width="66" height="32" rx="16" fill="#0b6e66"/>
+    <text x="169" y="406" fill="#fff">CSS</text>
+    <rect x="212" y="385" width="108" height="32" rx="16" fill="#0b6e66"/>
+    <text x="266" y="406" fill="#fff">JavaScript</text>
+    <rect x="330" y="385" width="82" height="32" rx="16" fill="#0f1c2e"/>
+    <text x="371" y="406" fill="#fff">Python</text>
+    <rect x="422" y="385" width="82" height="32" rx="16" fill="#0f1c2e"/>
+    <text x="463" y="406" fill="#fff">React</text>
+    <rect x="514" y="385" width="76" height="32" rx="16" fill="#0f1c2e"/>
+    <text x="552" y="406" fill="#fff">Flutter</text>
+  </g>
+</svg>
